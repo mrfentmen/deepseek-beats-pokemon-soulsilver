@@ -1,0 +1,30 @@
+#!/bin/bash
+# Start the patched ai-plays-online (screen MCP) with a Pokémon SoulSilver ROM.
+# Usage: ./run.sh /path/to/soulsilver.nds
+set -e
+DIR="$(cd "$(dirname "$0")" && pwd)"
+if [ -x "$DIR/tools/java/Contents/Home/bin/java" ]; then
+  JAVA="$DIR/tools/java/Contents/Home/bin/java"
+elif [ -x /opt/homebrew/opt/openjdk@21/bin/java ]; then
+  JAVA=/opt/homebrew/opt/openjdk@21/bin/java
+else
+  JAVA=java
+fi
+JAR="$DIR/tools/app/ai-plays-online-screen-mcp.jar"
+ROM="${1:-$POKEMON_ROM}"
+if [ -z "$ROM" ]; then
+  echo "No ROM path. Use: ./run.sh /path/to/soulsilver.nds"
+  exit 1
+fi
+if [ ! -f "$ROM" ]; then
+  echo "ROM not found: $ROM"
+  exit 1
+fi
+if [ ! -f "$JAR" ]; then
+  echo "Patched jar missing: $JAR. Run tools/build_app.sh first."
+  exit 1
+fi
+export DECISION_BACKEND=mcp
+export MCP_PORT="${MCP_PORT:-3334}"
+# JAVA_OPTS is optional (for example: JAVA_OPTS="-Duser.home=/tmp/test-home").
+exec "$JAVA" ${JAVA_OPTS:-} -jar "$JAR" "$ROM"
