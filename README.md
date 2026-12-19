@@ -18,9 +18,13 @@ Trainer Card — all 16 League Badges (Johto + Kanto), play time 164:36, money �
 
 <img src="evidence/trainer-card-1.png" width="512" alt="Trainer Card front: 16 badges, play time 164:36">
 
-Trainer Card back — Hall of Fame debut Dec 17, 2026, 5:08:
+League Badges — the Trainer Card flipped, all 16 badges facing front ("Sign your Trainer Card?" prompt):
 
-<img src="evidence/trainer-card-2.png" width="512" alt="Trainer Card back: Hall of Fame debut Dec 17, 2026">
+<img src="evidence/trainer-card-2.png" width="512" alt="League Badges: all 16 badges facing front">
+
+Trainer Card signed in-game (autograph on the back):
+
+<img src="evidence/trainer-card-signed.png" width="512" alt="Trainer Card signed">
 
 Party after beating Red:
 

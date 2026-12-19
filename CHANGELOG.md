@@ -54,6 +54,12 @@ App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run l
 
 ## Log (newest first)
 
+### 2026-12-18 — Trainer Card signed; badge screen proof
+- Signed the Trainer Card in-game: drew "B" on the signature pad → DONE → YES. The card back now shows the
+  autograph. Proof: `evidence/trainer-card-signed.png`.
+- Added the League Badges screen with all 16 badges facing front (user capture) as `evidence/trainer-card-2.png`,
+  replacing the edge-on badge shot; linked from `README.md`.
+
 ### 2026-12-18 — RED DEFEATED (run complete)
 - **Grind:** E4 rematch loop + Mt. Silver wild training → team Lv 80–100: AMPHAROS 96, FERALIGATR 100, LUGIA 86,
   MEWTWO 82, HO-OH 81, FEAROW 80. Taught LUGIA Dragon Pulse (TM59, over Roost), MEWTWO Rock Climb (HM08, over
