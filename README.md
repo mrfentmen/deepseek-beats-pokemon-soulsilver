@@ -8,6 +8,8 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 
 **Result write-up:** [RESULT.md](RESULT.md) — what was beaten, the Red fight turn by turn, and the proof files.
 
+**Proof media:** [Beat-Red GIF](evidence/red-win.gif) · [party screen](evidence/party.png) · [Ampharos summary — info](evidence/summary-info.png) · [Ampharos summary — stats](evidence/summary-stats.png)
+
 **Research and plan (read these before playing — do not rely on memory):**
 - [docs/GAME_INFO.md](docs/GAME_INFO.md) — ROM/version facts, controls, saving, HMs/TMs, key items, shops, mechanics, version differences, boss teams, gotchas, sources.
 - [docs/BEAT_PLAN.md](docs/BEAT_PLAN.md) — starter choice, team plan, HM plan, stage route, gym puzzle answers, boss counters, gate checklist.
