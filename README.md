@@ -14,10 +14,6 @@ Beat Red — full fight (GIF):
 
 ![Beat Red — full fight](evidence/red-win.gif)
 
-League Badges — all 16 badges facing front ("Sign your Trainer Card?" prompt):
-
-<img src="evidence/trainer-card-2.png" width="512" alt="League Badges: all 16 badges facing front">
-
 Trainer Card signed in-game (autograph on the back):
 
 <img src="evidence/trainer-card-signed.png" width="512" alt="Trainer Card signed">
@@ -33,6 +29,22 @@ AMPHAROS Lv96 — summary (info / stats):
 FERALIGATR Lv100 (starter) — stats page:
 
 <img src="evidence/feraligatr-stats.png" width="400" alt="Feraligatr stats">
+
+FEAROW Lv80 — stats page:
+
+<img src="evidence/fearow-stats.png" width="400" alt="Fearow stats">
+
+LUGIA Lv86 — stats page:
+
+<img src="evidence/lugia-stats.png" width="400" alt="Lugia stats">
+
+MEWTWO Lv82 — stats page:
+
+<img src="evidence/mewtwo-stats.png" width="400" alt="Mewtwo stats">
+
+HO-OH Lv81 — stats page:
+
+<img src="evidence/ho-oh-stats.png" width="400" alt="Ho-Oh stats">
 
 **Research and plan (read these before playing — do not rely on memory):**
 - [docs/GAME_INFO.md](docs/GAME_INFO.md) — ROM/version facts, controls, saving, HMs/TMs, key items, shops, mechanics, version differences, boss teams, gotchas, sources.

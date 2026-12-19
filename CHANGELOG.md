@@ -54,11 +54,12 @@ App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run l
 
 ## Log (newest first)
 
-### 2026-12-18 — Trainer Card signed; badge screen proof
+### 2026-12-18 — Trainer Card signed; team stats screenshots
 - Signed the Trainer Card in-game: drew "B" on the signature pad → DONE → YES. The card back now shows the
   autograph. Proof: `evidence/trainer-card-signed.png`.
-- Added the League Badges screen with all 16 badges facing front (user capture) as `evidence/trainer-card-2.png`,
-  replacing the edge-on badge shot; linked from `README.md`.
+- README proof media: dropped the edge-on badge shots (`trainer-card-1.png`, `trainer-card-2.png`) and added
+  stats-page screenshots for the rest of the team: `fearow-stats.png`, `lugia-stats.png`, `mewtwo-stats.png`,
+  `ho-oh-stats.png`.
 
 ### 2026-12-18 — RED DEFEATED (run complete)
 - **Grind:** E4 rematch loop + Mt. Silver wild training → team Lv 80–100: AMPHAROS 96, FERALIGATR 100, LUGIA 86,
