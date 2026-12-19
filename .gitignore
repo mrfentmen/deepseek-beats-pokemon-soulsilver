@@ -4,6 +4,7 @@ tools/java/
 tools/app/
 tools/.mcp_session
 tools/.mcp_images/
+__pycache__/
 *.sav
 *.dsv
 *.state

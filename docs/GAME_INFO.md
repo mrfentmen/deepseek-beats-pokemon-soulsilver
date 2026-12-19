@@ -14,9 +14,7 @@ Bulbapedia (Version-exclusive Pokémon, Exp. Share).
 - Generation IV game, Johto + Kanto (Kanto is post-game). Remake of Gold/Silver with following Pokémon,
   Gen 4 battle mechanics (physical/special split by move), Apricorns/Kurt balls, Pokéathlon, Voltorb Flip,
   Safari Zone, 4th-gen evolutions (e.g., Gliscor, Mamoswine, Magnezone, Tangrowth, Yanmega).
-- **Harness:** ai-plays-online knows only HeartGold (`IPKE`) and pokemon-client's typed RAM reader ships only
-  a HeartGold US address table. SoulSilver `IPGE` runs as `Unknown DS game (SCREEN)` on the patched screen MCP:
-  you see both screens, send raw buttons/touch. No typed state/map. Trust the screens and `docs/WALKTHROUGH.md`.
+- **Harness:** ai-plays-online now has the `pokemon-soulsilver` typed profile and a SoulSilver `IPGE` address table in pokemon-client (same main-binary addresses as HeartGold US, from the pret `soulsilver.us` xMAP). `get_state` gives decoded screen/menus/dialogue/battle, team, position + text map, recent events and valid typed actions; `act` runs a typed action (raw press fallback), `lookup` gives game data, `screenshot` gives both screens.
 
 ## 2. Controls & UI (DS + touch)
 

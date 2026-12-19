@@ -1,5 +1,5 @@
 #!/bin/bash
-# Start the patched ai-plays-online (screen MCP) with a Pokémon SoulSilver ROM.
+# Start the patched ai-plays-online (typed SoulSilver MCP + screen fallback) with a Pokémon SoulSilver ROM.
 # Usage: ./run.sh /path/to/soulsilver.nds
 set -e
 DIR="$(cd "$(dirname "$0")" && pwd)"

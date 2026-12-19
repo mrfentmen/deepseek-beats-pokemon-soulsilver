@@ -1,5 +1,5 @@
 #!/bin/bash
-# Build ai-plays-online (tested commit) with the screen-only MCP server patch.
+# Build ai-plays-online (tested commit) with the screen-only MCP server and SoulSilver typed reader patches.
 # Writes tools/app/ai-plays-online-screen-mcp.jar (not committed).
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
@@ -14,6 +14,12 @@ git -C "$SRC" checkout -q "$COMMIT"
 git -C "$SRC" submodule update --init --recursive -q
 if ! grep -q "class ScreenMcpServer" "$SRC/src/main/kotlin/me/nathanfallet/aiplayspokemon/mcp/ScreenMcpServer.kt" 2>/dev/null; then
   git -C "$SRC" apply "$DIR/patches/screen-mcp.patch"
+fi
+if ! grep -q 'id = "pokemon-soulsilver"' "$SRC/src/main/kotlin/me/nathanfallet/aiplayspokemon/games/GameCatalog.kt" 2>/dev/null; then
+  git -C "$SRC" apply "$DIR/patches/soulsilver.patch"
+fi
+if ! grep -q "SOULSILVER_US" "$SRC/client/pokemon-client/pokemon-client/src/commonMain/kotlin/dev/kotlinds/pokemonclient/games/hgss/HgssAddresses.kt" 2>/dev/null; then
+  git -C "$SRC/client/pokemon-client" apply "$DIR/patches/pokemon-client-soulsilver.patch"
 fi
 export JAVA_HOME="$JAVA"
 (cd "$SRC" && ./gradlew packageUberJarForCurrentOS -Puniversal --console=plain)

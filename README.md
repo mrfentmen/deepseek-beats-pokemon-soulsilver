@@ -4,7 +4,7 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 
 **Repo:** https://github.com/mrfentmen/deepseek-beats-pokemon-soulsilver
 
-**Status: setup + full docs done; run not started (0 badges, New Bark Town).** See [CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
+**Status: COMPLETE — 16/16 badges, Hall of Fame, and Red defeated at Mt. Silver Summit (2026-12-18).** See [CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 **Research and plan (read these before playing — do not rely on memory):**
 - [docs/GAME_INFO.md](docs/GAME_INFO.md) — ROM/version facts, controls, saving, HMs/TMs, key items, shops, mechanics, version differences, boss teams, gotchas, sources.
@@ -15,11 +15,12 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 ## How it plays
 
 - Agent: Buffy, an AI coding agent (Freebuff).
-- Harness: [ai-plays-online](https://github.com/SamurAI-Official/ai-plays-online), upstream commit `266fae4ebf971f13274070f453e860d65b642f5c` plus `patches/screen-mcp.patch` (same patch as the Pokémon White repo).
-- **Important harness fact:** ai-plays-online ships a game profile only for **HeartGold (`IPKE`)** and a typed RAM reader (pokemon-client) with an address table only for HeartGold US. SoulSilver `IPGE` is not in its catalog, so the patched app loads it as `Unknown DS game (SCREEN)` and serves the **screen MCP server**:
-  - `get_state` — both DS screens as PNG pictures, available actions, last report.
-  - `act` — press / hold / wait / touch (raw buttons; optional `then` chain, max 8).
-  - `screenshot` — both screens only.
+- Harness: [ai-plays-online](https://github.com/SamurAI-Official/ai-plays-online), upstream commit `266fae4ebf971f13274070f453e860d65b642f5c` plus `patches/screen-mcp.patch`, `patches/soulsilver.patch`, and `patches/pokemon-client-soulsilver.patch`.
+- **SoulSilver typed support (easy mode):** ai-plays-online ships a game profile and typed RAM reader only for HeartGold (`IPKE`). Our patches add the `pokemon-soulsilver` profile and a SoulSilver `IPGE` address table in pokemon-client (same main-binary addresses as HeartGold US, from the pret `soulsilver.us` xMAP). The app now detects `IPGE` as **Pokémon SoulSilver** and serves the typed MCP server:
+  - `get_state` — decoded screen/menus/dialogue/battle, team, position + text map, recent events, available typed actions.
+  - `act` — typed action (for example `{"type":"press","button":"a"}`, walking, interact, battle moves) with optional `then` chain and `reasoning`.
+  - `lookup` — game knowledge (species, moves, items, types, encounters) within the run's knowledge level.
+  - `screenshot` — both DS screens as PNG, for anything not decoded.
 - MCP server: `http://127.0.0.1:3334/mcp` by default for this repo (`run.sh` defaults `MCP_PORT=3334`; `tools/mcp_client.py` defaults to 3334). This keeps it separate from the White run on 3333.
 - Agent talks to the server with `tools/mcp_client.py` (Python stdlib only). Images are saved under `tools/.mcp_images/`.
 - `tools/ocr.py` reads text from saved screens with macOS Vision (optional). Needs `pillow` + `pyobjc-framework-Vision`; on this Mac use the local venv (see `CONTINUE_PROMPT.md`).
@@ -46,8 +47,10 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 | `CONTINUE_PROMPT.md` | Prompt used to resume in a new chat |
 | `notes/NOTES.md` | In-game notes: team, badges, next goal |
 | `run.sh` | Starts the patched harness with the local ROM (default MCP port 3334) |
-| `patches/screen-mcp.patch` | Screen-only MCP server patch for ai-plays-online |
-| `tools/build_app.sh` | Clones upstream, applies the patch, builds the jar |
+| `patches/screen-mcp.patch` | Screen-only MCP server patch for ai-plays-online (fallback for unknown games) |
+| `patches/soulsilver.patch` | Adds the `pokemon-soulsilver` (`IPGE`) typed game profile to ai-plays-online |
+| `patches/pokemon-client-soulsilver.patch` | Adds SoulSilver `IPGE` to pokemon-client's HGSS typed reader (reuses HeartGold US addresses) |
+| `tools/build_app.sh` | Clones upstream, applies the patches, builds the jar |
 | `tools/mcp_client.py` | Tiny MCP client (Python stdlib only) |
 | `tools/ocr.py` | macOS Vision OCR for saved screens |
 | `evidence/` | Run logs, screenshots, saves, proof |
@@ -55,19 +58,21 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 ## Setup (to reproduce)
 
 1. Install Java 21 (Temurin 21 or Homebrew `openjdk@21`).
-2. Build the patched app: `./tools/build_app.sh` (clone upstream commit `266fae4e…`, apply patch, write `tools/app/ai-plays-online-screen-mcp.jar`).
+2. Build the patched app: `./tools/build_app.sh` (clone upstream commit `266fae4e…`, apply the screen and SoulSilver patches, write `tools/app/ai-plays-online-screen-mcp.jar`).
 3. Put your own legally dumped Pokémon SoulSilver ROM at `rom/soulsilver.nds` (header `IPGE`, 128 MiB).
 4. Run `./run.sh rom/soulsilver.nds` (defaults to MCP port 3334; override with `MCP_PORT=...`). First launch needs the DeSmuME core in `~/.ai-plays-online/cores/`.
-5. Talk MCP over `http://127.0.0.1:3334/mcp`: `python3 tools/mcp_client.py init`, then `call get_state '{}'`.
+5. Talk MCP over `http://127.0.0.1:3334/mcp`: `python3 tools/mcp_client.py init`, then `call get_state '{}'` (typed state + actions) or `call screenshot '{}'` (both screens).
 
 ## Progress
 
 | Milestone | Status |
 |---|---|
-| Setup: ROM, patched screen MCP, tools | done |
+| Setup: ROM, patched typed MCP (SoulSilver profile), tools | done |
 | Full game research, beat plan, full walkthrough | done |
-| New game + starter (plan: Totodile) | not started |
-| Zephyr Badge (Falkner, Violet) | 0 / 8 badges |
-| Elite Four + Champion Lance | not started |
-| Lugia (Whirl Islands, main-story legendary) | not started |
-| Hall of Fame | not yet |
+| New game + starter (Totodile) | done |
+| Johto badges | 8 / 8 |
+| Elite Four + Champion Lance | done |
+| Lugia (Whirl Islands, main-story legendary) | caught |
+| Hall of Fame | done (3 registrations) |
+| Kanto badges | 8 / 8 |
+| Red (Mt. Silver Summit) | **defeated** — 2026-12-18 |

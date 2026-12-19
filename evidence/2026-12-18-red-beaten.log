@@ -1,0 +1,78 @@
+==== START Mt. Silver Cave (Mount Silver Cave Summit) (30,36) overworld AMPHAROS:L96(308/308) FERALIGATR:L100(320/328) FEAROW:L80(221/221) LUGIA:L85(282/282) MEWTWO:L82(281/281) HO-OH:L81(283/283)
+WALK {"ok": true, "detail": "arrived at 30,13"}
+AT Mt. Silver Cave (Mount Silver Cave Summit) (30,13) overworld
+TALK {"ok": true, "detail": "now: dialogue:field"}
+AFTER_TALK None (None,None) battle_command {"kind": "battle_command", "awaiting": "input", "highlighted": "none (the first D-pad press only shows the cursor)", "entries": [{"id": "option:fight", "label": "FIGHT"}, {"id": "option:bag", "label":
+FOE PIKACHU L88 186/186 Electric
+T1 AMPHAROS L96 308/308 [-] vs PIKACHU 186/186 | Full Heal=6,Hyper Potion=98
+   -> attack move:85 
+   ATK move:85 {"ok": true} | [battle] Hail continues to fall. / [battle] AMPHAROS is buffeted by the Hail!
+FOE SNORLAX L82 379/379 Normal
+T2 AMPHAROS L96 213/308 [-] vs SNORLAX 379/379 | Full Heal=6,Hyper Potion=98
+   -> switch mon:90e38a9d.4a090c85 
+   SWITCH {"ok": true} | [battle] What will FERALIGATR do?
+T3 FERALIGATR L100 250/328 [-] vs SNORLAX 356/379 | Full Heal=6,Hyper Potion=98
+   -> attack move:127 
+   ATK move:127 {"ok": true} | [battle] The foe’s SNORLAX is buffeted by the Hail! / [battle] What will FERALIGATR do?
+T4 FERALIGATR L100 158/328 [-] vs SNORLAX 168/379 | Full Heal=6,Hyper Potion=98
+   -> item item:25 [target 0e38a9d.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:90e38a9d.4a090c85: The foe’s SNORLAX is buffeted by the Hail!"} | [battle] The foe’s SNORLAX is buffeted by the Hail! / [battle] What will FERALIGATR do?
+T5 FERALIGATR L100 236/328 [-] vs SNORLAX 145/379 | Full Heal=6,Hyper Potion=97
+   -> attack move:127 
+   ATK move:127 {"ok": true} | [battle] ₧₦ Trainer Red sent out VENUSAUR! / [battle] What will FERALIGATR do?
+FOE VENUSAUR L84 253/253 Grass/Poison
+T6 FERALIGATR L100 216/328 [-] vs VENUSAUR 253/253 | Full Heal=6,Hyper Potion=97
+   -> switch mon:69e22ecf.4a090c85 
+   SWITCH {"ok": true} | [battle] What will LUGIA do?
+T7 LUGIA L85 244/282 [-] vs VENUSAUR 238/253 | Full Heal=6,Hyper Potion=97
+   -> attack move:177 
+   ATK move:177 {"ok": true} | [battle] The foe’s VENUSAUR is buffeted by the Hail! / [battle] What will LUGIA do?
+T8 LUGIA L85 170/282 [-] vs VENUSAUR 19/253 | Full Heal=6,Hyper Potion=97
+   -> attack move:177 
+   ATK move:177 {"ok": true} | [battle] The foe’s VENUSAUR is buffeted by the Hail! / [battle] What will LUGIA do?
+T9 LUGIA L85 153/282 [-] vs VENUSAUR 238/253 | Full Heal=6,Hyper Potion=97
+   -> attack move:177 
+   ATK move:177 {"ok": true} | [battle] LUGIA is hurt by poison! / [battle] What will LUGIA do?
+T10 LUGIA L85 38/282 [poisoned] vs VENUSAUR 17/253 | Full Heal=6,Hyper Potion=97
+   -> item item:25 [target 9e22ecf.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:69e22ecf.4a090c85: The foe’s VENUSAUR is buffeted by the Hail!"} | [battle] LUGIA is hurt by poison! / [battle] What will LUGIA do?
+T11 LUGIA L85 126/282 [poisoned] vs VENUSAUR 2/253 | Full Heal=6,Hyper Potion=96
+   -> item item:25 [target 9e22ecf.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:69e22ecf.4a090c85: ₧₦ Trainer Red sent out LAPRAS!"} | [battle] ₧₦ Trainer Red sent out LAPRAS! / [battle] What will LUGIA do?
+FOE LAPRAS L80 322/322 Water/Ice
+T12 LUGIA L85 169/282 [poisoned] vs LAPRAS 322/322 | Full Heal=6,Hyper Potion=95
+   -> item item:27 [target 9e22ecf.4a090c85]
+   ITEM item:27 {"ok": true, "detail": "used item:27 on mon:69e22ecf.4a090c85"} | [battle] LUGIA is buffeted by the Hail! / [battle] What will LUGIA do?
+T13 LUGIA L85 14/282 [-] vs LAPRAS 322/322 | Full Heal=5,Hyper Potion=95
+   -> item item:25 [target 9e22ecf.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:69e22ecf.4a090c85"} | [battle] LUGIA is buffeted by the Hail! / [battle] What will LUGIA do?
+T14 LUGIA L85 163/282 [-] vs LAPRAS 322/322 | Full Heal=5,Hyper Potion=94
+   -> switch mon:df67ecc6.4a090c85 
+   SWITCH {"ok": true} | [battle] What will AMPHAROS do?
+T15 AMPHAROS L96 89/308 [-] vs LAPRAS 322/322 | Full Heal=5,Hyper Potion=94
+   -> item item:25 [target f67ecc6.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:df67ecc6.4a090c85"} | [battle] AMPHAROS is buffeted by the Hail! / [battle] What will AMPHAROS do?
+T16 AMPHAROS L96 173/308 [-] vs LAPRAS 322/322 | Full Heal=5,Hyper Potion=93
+   -> attack move:85 
+   ATK move:85 {"ok": true} | [battle] LUGIA gained 1876 Exp. Points!  / [battle] LUGIA grew to Lv. 86! 
+FOE BLASTOISE L84 251/251 Water
+T17 AMPHAROS L96 154/308 [-] vs BLASTOISE 251/251 | Full Heal=5,Hyper Potion=93
+   -> attack move:85 
+   ATK move:85 {"ok": true} | [battle] AMPHAROS is buffeted by the Hail! / [battle] ₧₦ Trainer Red sent out CHARIZARD!
+FOE CHARIZARD L84 250/250 Fire/Flying
+T18 AMPHAROS L96 61/308 [-] vs CHARIZARD 250/250 | Full Heal=5,Hyper Potion=93
+   -> item item:25 [target f67ecc6.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:df67ecc6.4a090c85: AMPHAROS is buffeted by the Hail!"} | [battle] AMPHAROS is buffeted by the Hail! / [battle] What will AMPHAROS do?
+T19 AMPHAROS L96 172/308 [-] vs CHARIZARD 235/250 | Full Heal=5,Hyper Potion=92
+   -> switch mon:90e38a9d.4a090c85 
+   SWITCH {"ok": true} | [battle] What will FERALIGATR do?
+T20 FERALIGATR L100 151/328 [-] vs CHARIZARD 205/250 | Full Heal=5,Hyper Potion=92
+   -> item item:25 [target 0e38a9d.4a090c85]
+   ITEM item:25 {"ok": true, "detail": "used item:25 on mon:90e38a9d.4a090c85: The foe’s CHARIZARD is buffeted by the Hail!"} | [battle] The foe’s CHARIZARD is buffeted by the Hail! / [battle] What will FERALIGATR do?
+T21 FERALIGATR L100 230/328 [-] vs CHARIZARD 190/250 | Full Heal=5,Hyper Potion=91
+   -> attack move:127 
+   ATK move:127 {"ok": true} | [battle] BUFFY got $33600 for winning! Sent some to Mom!  / [field] PKMN Trainer Red: .................. ..................
+ POST 0 overworld awaiting= animation text= 
+FINAL Mt. Silver Cave (Mount Silver Cave Summit) (30,12) overworld AMPHAROS:L96(172/308) FERALIGATR:L100(230/328) FEAROW:L80(221/221) LUGIA:L86(167/286) MEWTWO:L82(281/281) HO-OH:L81(283/283) money= 217085
+SAVE {"ok": false, "error": {"code": "NOT_AVAILABLE", "message": "save_game isn't possible on this screen"}}
+{"ok": false, "error": {"code": "NOT_AVAILABLE", "message": "save_game isn't possible on this screen"}}
