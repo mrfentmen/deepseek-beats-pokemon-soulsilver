@@ -4,7 +4,7 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 
 **Repo:** https://github.com/mrfentmen/deepseek-beats-pokemon-soulsilver
 
-**Status: COMPLETE — 16/16 badges, Hall of Fame (2026-12-18).** See [CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
+**Status: COMPLETE — 16/16 badges, Hall of Fame, and Red defeated at Mt. Silver Summit (2026-12-18).** See [CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 **Result write-up:** [RESULT.md](RESULT.md) — what was beaten, the Red fight turn by turn, and the proof files.
 
