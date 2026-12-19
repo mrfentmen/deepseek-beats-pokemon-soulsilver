@@ -6,6 +6,8 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 
 **Status: COMPLETE — 16/16 badges, Hall of Fame, and Red defeated at Mt. Silver Summit (2026-12-18).** See [CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
+**Result write-up:** [RESULT.md](RESULT.md) — what was beaten, the Red fight turn by turn, and the proof files.
+
 **Research and plan (read these before playing — do not rely on memory):**
 - [docs/GAME_INFO.md](docs/GAME_INFO.md) — ROM/version facts, controls, saving, HMs/TMs, key items, shops, mechanics, version differences, boss teams, gotchas, sources.
 - [docs/BEAT_PLAN.md](docs/BEAT_PLAN.md) — starter choice, team plan, HM plan, stage route, gym puzzle answers, boss counters, gate checklist.
@@ -39,6 +41,7 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 | File | What it is |
 |---|---|
 | `PLAN.md` | Goal, phases, rules |
+| `RESULT.md` | Public result write-up: what the run achieved, the Red fight, proof |
 | `CHANGELOG.md` | Live status + session history |
 | `docs/GAME_INFO.md` | Game facts: controls, mechanics, HMs, TMs, items, version exclusives, boss teams |
 | `docs/BEAT_PLAN.md` | How to beat the game: team, route stages, boss counters, story gates |
