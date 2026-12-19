@@ -8,7 +8,31 @@ An AI agent (Buffy) plays **Pokémon SoulSilver (Nintendo DS)** from a new game 
 
 **Result write-up:** [RESULT.md](RESULT.md) — what was beaten, the Red fight turn by turn, and the proof files.
 
-**Proof media:** [Beat-Red GIF](evidence/red-win.gif) · [party screen](evidence/party.png) · [Ampharos summary — info](evidence/summary-info.png) · [Ampharos summary — stats](evidence/summary-stats.png)
+## Proof media (screenshots from the run)
+
+Beat Red — full fight (GIF):
+
+![Beat Red — full fight](evidence/red-win.gif)
+
+Trainer Card — all 16 League Badges (Johto + Kanto), play time 164:36, money ₽217,085, Pokédex 19, score 6655, adventure started Dec 16, 2026:
+
+<img src="evidence/trainer-card-1.png" width="512" alt="Trainer Card front: 16 badges, play time 164:36">
+
+Trainer Card back — Hall of Fame debut Dec 17, 2026, 5:08:
+
+<img src="evidence/trainer-card-2.png" width="512" alt="Trainer Card back: Hall of Fame debut Dec 17, 2026">
+
+Party after beating Red:
+
+<img src="evidence/party.png" width="512" alt="Party: Ampharos Lv96, Feraligatr Lv100, Fearow Lv80, Lugia Lv86, Mewtwo Lv82, Ho-Oh Lv81">
+
+AMPHAROS Lv96 — summary (info / stats):
+
+<img src="evidence/summary-info.png" width="400" alt="Ampharos summary info"> <img src="evidence/summary-stats.png" width="400" alt="Ampharos stats">
+
+FERALIGATR Lv100 (starter) — stats page:
+
+<img src="evidence/feraligatr-stats.png" width="400" alt="Feraligatr stats">
 
 **Research and plan (read these before playing — do not rely on memory):**
 - [docs/GAME_INFO.md](docs/GAME_INFO.md) — ROM/version facts, controls, saving, HMs/TMs, key items, shops, mechanics, version differences, boss teams, gotchas, sources.
