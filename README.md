@@ -26,25 +26,25 @@ AMPHAROS Lv96 — summary (info / stats):
 
 <img src="evidence/summary-info.png" width="400" alt="Ampharos summary info"> <img src="evidence/summary-stats.png" width="400" alt="Ampharos stats">
 
-FERALIGATR Lv100 (starter) — stats page:
+FERALIGATR Lv100 (starter) — summary (info / stats):
 
-<img src="evidence/feraligatr-stats.png" width="400" alt="Feraligatr stats">
+<img src="evidence/feraligatr-info.png" width="400" alt="Feraligatr summary info"> <img src="evidence/feraligatr-stats.png" width="400" alt="Feraligatr stats">
 
-FEAROW Lv80 — stats page:
+FEAROW Lv80 — summary (info / stats):
 
-<img src="evidence/fearow-stats.png" width="400" alt="Fearow stats">
+<img src="evidence/fearow-info.png" width="400" alt="Fearow summary info"> <img src="evidence/fearow-stats.png" width="400" alt="Fearow stats">
 
-LUGIA Lv86 — stats page:
+LUGIA Lv86 — summary (info / stats):
 
-<img src="evidence/lugia-stats.png" width="400" alt="Lugia stats">
+<img src="evidence/lugia-info.png" width="400" alt="Lugia summary info"> <img src="evidence/lugia-stats.png" width="400" alt="Lugia stats">
 
-MEWTWO Lv82 — stats page:
+MEWTWO Lv82 — summary (info / stats):
 
-<img src="evidence/mewtwo-stats.png" width="400" alt="Mewtwo stats">
+<img src="evidence/mewtwo-info.png" width="400" alt="Mewtwo summary info"> <img src="evidence/mewtwo-stats.png" width="400" alt="Mewtwo stats">
 
-HO-OH Lv81 — stats page:
+HO-OH Lv81 — summary (info / stats):
 
-<img src="evidence/ho-oh-stats.png" width="400" alt="Ho-Oh stats">
+<img src="evidence/ho-oh-info.png" width="400" alt="Ho-Oh summary info"> <img src="evidence/ho-oh-stats.png" width="400" alt="Ho-Oh stats">
 
 **Research and plan (read these before playing — do not rely on memory):**
 - [docs/GAME_INFO.md](docs/GAME_INFO.md) — ROM/version facts, controls, saving, HMs/TMs, key items, shops, mechanics, version differences, boss teams, gotchas, sources.

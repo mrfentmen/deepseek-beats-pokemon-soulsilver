@@ -54,6 +54,11 @@ App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run l
 
 ## Log (newest first)
 
+### 2026-12-18 — Team info-page screenshots
+- Captured summary INFO pages for the rest of the team in-game: `evidence/feraligatr-info.png`,
+  `evidence/fearow-info.png`, `evidence/lugia-info.png`, `evidence/mewtwo-info.png`, `evidence/ho-oh-info.png`.
+- README proof media: each non-Ampharos party member now shows summary info + stats.
+
 ### 2026-12-18 — Trainer Card signed; team stats screenshots
 - Signed the Trainer Card in-game: drew "B" on the signature pad → DONE → YES. The card back now shows the
   autograph. Proof: `evidence/trainer-card-signed.png`.
