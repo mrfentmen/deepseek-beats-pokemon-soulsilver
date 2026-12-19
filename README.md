@@ -14,11 +14,7 @@ Beat Red — full fight (GIF):
 
 ![Beat Red — full fight](evidence/red-win.gif)
 
-Trainer Card — all 16 League Badges (Johto + Kanto), play time 164:36, money ₽217,085, Pokédex 19, score 6655, adventure started Dec 16, 2026:
-
-<img src="evidence/trainer-card-1.png" width="512" alt="Trainer Card front: 16 badges, play time 164:36">
-
-League Badges — the Trainer Card flipped, all 16 badges facing front ("Sign your Trainer Card?" prompt):
+League Badges — all 16 badges facing front ("Sign your Trainer Card?" prompt):
 
 <img src="evidence/trainer-card-2.png" width="512" alt="League Badges: all 16 badges facing front">
 
