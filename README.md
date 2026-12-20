@@ -61,7 +61,7 @@ HO-OH Lv81 — summary (info / stats):
   - `act` — typed action (for example `{"type":"press","button":"a"}`, walking, interact, battle moves) with optional `then` chain and `reasoning`.
   - `lookup` — game knowledge (species, moves, items, types, encounters) within the run's knowledge level.
   - `screenshot` — both DS screens as PNG, for anything not decoded.
-- MCP server: `http://127.0.0.1:3334/mcp` by default for this repo (`run.sh` defaults `MCP_PORT=3334`; `tools/mcp_client.py` defaults to 3334). This keeps it separate from the White run on 3333.
+- MCP server: `http://127.0.0.1:3334/mcp` by default for this repo (`run.sh` defaults `MCP_PORT=3334`; `tools/mcp_client.py` defaults to 3334).
 - Agent talks to the server with `tools/mcp_client.py` (Python stdlib only). Images are saved under `tools/.mcp_images/`.
 - `tools/ocr.py` reads text from saved screens with macOS Vision (optional). Needs `pillow` + `pyobjc-framework-Vision`; on this Mac use the local venv (see `CONTINUE_PROMPT.md`).
 - Emulator: DeSmuME libretro core (already in `~/.ai-plays-online/cores/desmume_libretro.dylib`).
